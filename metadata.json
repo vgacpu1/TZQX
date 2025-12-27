@@ -1,0 +1,5 @@
+{
+  "name": "资金追踪(Local)",
+  "description": "A sophisticated local-first investment tracking application. Monitor your portfolio performance with daily logs and visual charts entirely offline for maximum privacy.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,18 @@
+
+{
+  "short_name": "投资追踪",
+  "name": "投资追踪 Pro - 智能资产管理",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2454/2454282.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#02120b",
+  "background_color": "#02120b",
+  "orientation": "portrait"
+}
